@@ -1,4 +1,4 @@
-package fr.univamu.svg;
+package fr.univamu.geometry;
 
 public record Vector2D(double x, double y) {
 

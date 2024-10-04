@@ -1,7 +1,10 @@
 package fr.univamu;
 
+import fr.univamu.geometry.Disc;
 import fr.univamu.geometry.Shape;
+import fr.univamu.geometry.Vector2D;
 import fr.univamu.svg.SvgElement;
+
 
 import java.io.FileNotFoundException;
 
@@ -26,6 +29,6 @@ public class App {
   }
 
   public static void main(String[] args) throws FileNotFoundException {
-    // write(new Circle(1),"out/circle.svg");
+    write(new Disc(5, new Vector2D(0,0)),"circle.svg");
   }
 }
