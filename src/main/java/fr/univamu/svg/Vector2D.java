@@ -28,11 +28,8 @@ public record Vector2D(double x, double y) {
     }
 
     // Rotation
-    public Vector2D rotate(double angle, Vector2D v) {
-        double radians = Math.toRadians(angle);
-        double cos = Math.cos(radians);
-        double sin = Math.sin(radians);
-        return new Vector2D(cos * v.x, -sin * v.y);
+    public Vector2D rotate(double angle) {
+        return new Vector2D(x*Math.cos(angle) - y*Math.sin(angle), x*Math.sin(angle) + y*Math.cos(angle));
     }
 
     // Polar
